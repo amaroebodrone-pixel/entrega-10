@@ -565,10 +565,15 @@ async function iniciarSimulador() {
         proximoId = calcularProximoId(metasDeAhorro);
         actualizarVista();
         programarRecordatorio();
+
+        // Con las metas ya listas, pedimos las ideas al JSON
+        // (así en cada carga de la página se hace un fetch, aunque haya datos guardados)
+        cargarIdeas();
     }
 }
 
-// IDEAS DE METAS con fetch + async/await: se piden cuando el usuario toca el botón
+// IDEAS DE METAS con fetch + async/await: se piden al cargar la página
+// y de nuevo cada vez que el usuario toca el botón "Ver otras ideas"
 async function cargarIdeas() {
     btnIdeas.disabled = true;
     contenedorIdeas.innerHTML = `<p class="cargando"><span class="spinner"></span> Buscando ideas...</p>`;
@@ -682,6 +687,6 @@ contenedorMetas.addEventListener("keydown", (evento) => {
 
 
 // =====================================================
-// INICIO: arranca la carga asíncrona de las metas
+// INICIO: arranca la carga asíncrona de las metas (y después la de las ideas)
 // =====================================================
 iniciarSimulador();
