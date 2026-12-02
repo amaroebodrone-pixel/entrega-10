@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "nombre": "Dron DJI Mini 4 Pro",
+        "montoObjetivo": 1380000,
+        "montoAhorrado": 415000
+    },
+    {
+        "id": 2,
+        "nombre": "Parlantes JBL para eventos",
+        "montoObjetivo": 960000,
+        "montoAhorrado": 230000
+    },
+    {
+        "id": 3,
+        "nombre": "Monitor para programar",
+        "montoObjetivo": 310000,
+        "montoAhorrado": 98000
+    },
+    {
+        "id": 4,
+        "nombre": "Hosting y dominio",
+        "montoObjetivo": 147500,
+        "montoAhorrado": 60000
+    },
+    {
+        "id": 5,
+        "nombre": "Curso de ciberseguridad",
+        "montoObjetivo": 385000,
+        "montoAhorrado": 385000
+    }
+]

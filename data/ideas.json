@@ -1,0 +1,10 @@
+[
+    { "nombre": "Consola de sonido", "montoObjetivo": 690000 },
+    { "nombre": "Micrófonos inalámbricos", "montoObjetivo": 245000 },
+    { "nombre": "Baterías extra para el dron", "montoObjetivo": 312000 },
+    { "nombre": "Máquina de humo", "montoObjetivo": 167000 },
+    { "nombre": "Disco SSD externo de 1 TB", "montoObjetivo": 138000 },
+    { "nombre": "Teclado mecánico", "montoObjetivo": 89500 },
+    { "nombre": "Silla para el escritorio", "montoObjetivo": 274000 },
+    { "nombre": "Router Wi-Fi 6", "montoObjetivo": 96000 }
+]
